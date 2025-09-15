@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Loan Application</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <!-- ... (your custom CSS, if needed) ... -->
+</head>
+
+
+<body>
+
+
+
+    <section class="hero is-primary is-bold">
+        <div class="hero-body">
+            <div class="container">
+                <h1 class="title">SINDHUJA.FIN</h1>
+                <h1 class="title">LOAN APPLICATION FORM</h1>
+
+            </div>
+        </div>
+    </section>
+    <!-- step1 -->
+
+    <form id="form" class="container m-4 pl-4">
+        <h2 class="label">Page 1: Cibil Check 👇</h2>
+        <button>
+            <a
+                href="https://www.paisabazaar.com/?utm_title=brand&utm_source=google_brand_PB&utm_medium=ppc0paisabazaar&utm_term=paisabazaar&utm_campaign=Paisa_Bazaar_-_Brand00Paisa_Bazaar_EM&Campaign=242111832&Adgroupid=20504833632&Loc_Inte=&Loc_Phys=9061952&Matchtype=e&Network=g&Device=c&Devicemodel=&Gclid=CjwKCAjw49vEBhAVEiwADnMbbGVjwrGqP1WdF0o0NaM1OuQDxGtorvrorv94xw7voW2kVmXnDH7AQRoC780QAvD_BwE&Keyword=paisabazaar&Placement=&Adpos=&gad_source=1&gad_campaignid=242111832&gbraid=0AAAAAD6AfabdW5vBrxBwVg7VUcoHNp-cY&gclid=CjwKCAjw49vEBhAVEiwADnMbbGVjwrGqP1WdF0o0NaM1OuQDxGtorvrorv94xw7voW2kVmXnDH7AQRoC780QAvD_BwE">paissa
+                Paisa_Bazaar_-_Brand00Paisa_Bazaar_EM</a><br>
+        </button> <br><br>
+        <label class="label">Upload CIBIL score 👇</label>
+        <div class="control">
+            <input class="input"  type="text" name="Cibil" maxlength="3" pattern="[0-9]{3}" placeholder="3-digit code"  placeholder="Enter CIBIL (650-999)" required>
+
+        </div><br>
+
+
+        <div class="field"><label for="pan" class="label">CENTER NAME</label>
+            <input class="input" name="CENTER NAME" type="text" placeholder=" ABCDE.....00"  required/>
+            <span>Format:  ABCDE.....00</span>
+        </div><br><br>
+
+        <!-- step2 -->
+
+        <h2 class="label">Page 2:Personal Details</h2>
+
+        <div class="field">
+            <label class="label">PAN First Name</label>
+            <div class="control">
+                <input class="input" type="text" placeholder="PAN First Name" name="first Name"  required />
+            </div>
+        </div>
+
+        <div class="field">
+            <label class="label">PAN Last Name</label>
+            <div class="control">
+                <input class="input" type="text" placeholder="PAN Last Name" name="last Name"  required />
+            </div>
+        </div>
+
+        <div class="field">
+            <label class="label">Date of Birth</label>
+            <div class="control">
+                <input class="input" type="date" placeholder="Your Date of Birth" name="DOB"  required />
+            </div>
+        </div>
+
+        <div class="field">
+            <label class="label">Gender</label>
+            <div class="control">
+                <label class="radio">
+                    <input type="radio" name="Gender" value="male"  /> Male
+                </label>
+                <label class="radio">
+                    <input type="radio" name="Gender" value="female"   /> Female
+                </label>
+            </div>
+        </div>
+        <div class="field"><label for="pan" class="label">PAN-card</label>
+            <input class="input" name="pan" type="text" placeholder="ABCDE1234F" pattern="[A-Z]{5}[0-9]{4}[A-Z]"
+                title="PAN format: 5 letters, 4 digits, 1 letter (e.g., ABCDE1234F)"  required />
+            <span>Format: ABCDE1234F</span>
+        </div>
+        <div class="field"><label class="label" for="religion">Religion</label>
+            <select class="input" id="religion" name="religion"  required>
+                <option value="">Select…</option>
+                <option>Hindu</option>
+                <option>Muslim</option>
+                <option>Christian</option>
+                <option>Sikh</option>
+                <option>Buddhist</option>
+                <option>Jain</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="field"><label class="label" for="maritalStatus">Marital Status</label>
+            <select class="input" id="maritalStatus" name="maritalStatus"  required>
+                <option value="">Select…</option>
+                <option>Single</option>
+                <option>Married</option>
+                <option>Divorced</option>
+                <option>Widowed</option>
+            </select>
+        </div>
+
+        <div class="field"><label class="label" for="mobile" class="req">Mobile Number</label>
+            <input class="input" id="mobile" name="mobile 1" type="tel" inputmode="numeric" placeholder="10-digit"
+                pattern="[0-9]{10}" maxlength="10"  required />
+        </div>
+
+        <div class="field"><label class="label" for="mobile" class="req">Nominee Mobile Number</label>
+            <input class="input" id="mobile" name="mobile 2" type="tel" inputmode="numeric" placeholder="10-digit"
+                pattern="[0-9]{10}" maxlength="10"  required />
+        </div>
+
+        <div class="field">
+            <label class="label">Email</label>
+            <div class="control">
+                <input class="input" type="email" placeholder="Your Email" name="Email" />
+            </div>
+        </div>
+        <!-- step3 -->
+
+        <h2 class="label">Page 3: Nominee Details</h2>
+        <div class="field"><label class="label" for="nomineeFirstName" class="req">Nominee First Name</label>
+            <input class="input" id="nomineeFirstName" name="nomineeFirstName" type="text"  required />
+        </div>
+        <div class="field"><label class="label" for="nomineeLastName" class="req">Nominee Last Name</label>
+            <input class="input" id="nomineeLastName" name="nomineeLastName" type="text"  required />
+        </div>
+        <div class="field"><label class="label" for="nomineeDob" class="req">Nominee DOB</label>
+            <input class="input" id="nomineeDob" name="nomineeDob" type="date"  required />
+        </div>
+
+        <div class="field">
+            <label class="label">Nominee Gender</label>
+            <div class="control" required >
+                <label class="radio">
+                    <input type="radio" name="nominee Gender" value="male"  /> Male
+                </label>
+                <label class="radio">
+                    <input type="radio" name="nominee Gender" value="female"  /> Female
+                </label>
+            </div>
+        </div>
+
+        <div class="field"><label class="label" for="religion">Religion</label>
+            <select class="input" id="religion" name="nomineereligion"  required>
+                <option value="">Select…</option>
+                <option>Hindu</option>
+                <option>Muslim</option>
+                <option>Christian</option>
+                <option>Sikh</option>
+                <option>Buddhist</option>
+                <option>Jain</option>
+                <option>Other</option>
+            </select>
+        </div>
+        <div class="field"><label class="label" for="maritalStatus">Marital Status</label>
+            <select class="input" id="maritalStatus" name="maritalStatus"  required>
+                <option value="">Select…</option>
+                <option>Single</option>
+                <option>Married</option>
+                <option>Divorced</option>
+                <option>Widowed</option>
+            </select>
+        </div>
+
+        
+        <div class="field"><label class="label" for="nominee work" class="req">Nominee work</label>
+            <input class="input" id="nominee work" name="nominee work" type="text"  required/>
+        </div>
+        
+        <!-- step4 -->
+        <h2 class="label">Page 4: Purpose of Loan</h2>
+        
+        <div class="field">
+            <label class="label" for="loanPurpose" class="req">Purpose</label>
+            <textarea class="input" id="loanPurpose" name="loanPurpose"
+            placeholder="Describe the purpose of the loan"  required></textarea>
+        </div>
+        
+        <!-- step5 -->
+        <h2 class="label" class="step-title" id="s5">Page 5: Address Details</h2>
+        
+        <div class="field"><label class="label" for="doorNo" class="req">Door No.Area</label>
+            <input class="input" id="doorNo.area" name="doorNo.area" type="text"  required />
+        </div>
+        
+        <div class="field"><label class="label" for="village" class="req">Village/Town</label>
+            <input class="input" id="village" name="village" type="text"  required />
+        </div>
+        <div class="field"><label class="label" for="district" class="req">District</label>
+            <input class="input" id="district" name="district" type="text"  required />
+        </div>
+        <div class="field"><label class="label" for="state" class="req">State</label>
+            <input class="input" id="state" name="state" type="text"   required/>
+        </div>
+        <div class="field"><label class="label" for="pincode" class="req">PIN Code</label>
+            <input class="input"  type="text" name="pincode" maxlength="6" pattern="[0-9]{6}" placeholder="6-digit PIN" required>
+            
+            <!-- step6 -->
+            <h2 class="label">Page 6: Employment Details</h2>
+            
+            <div class="field"><label class="label" for="occupation" class="req">Occupation</label>
+                <select class="input" id="occupation" name="occupation"  required>
+                    <option value="">Select…</option>
+                    <option>Salaried</option>
+                    <option>Self-employed</option>
+                    <option>Business</option>
+                    <option>Student</option>
+                    <option>Retired</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="field"><label class="label" for="monthlyIncome" class="req">Monthly Income (₹)</label>
+                <input class="input" id="monthlyIncome" name="monthlyIncome" type="number" min="0" step="100"
+                    placeholder="e.g., 45000"  required />
+            </div>
+            <div class="field"><label class="label" for="employerBusiness">Employer / Business</label>
+                <input class="input" id="employerBusiness" name="employerBusiness" type="text"  required />
+            </div>
+
+            <!-- step7 -->
+            <h2 class="label">Page 7: Account Details</h2>
+
+            <div class="field"><label class="label" for="bankName" class="req">Bank Name</label>
+                <input class="input" id="bankName" name="bankName" type="text"  required />
+            </div>
+            <div class="field"><label class="label" for="branchName" class="req">Branch Name</label>
+                <input class="input" id="branchName" name="branchName" type="text"  required />
+            </div>
+            <div class="field"><label class="label" for="accountNumber" class="req">Account Number</label>
+                <input class="input" id="accountNumber" name="accountNumber" type="text" inputmode="numeric"  required />
+            </div>
+            <div class="field"><label class="label" for="ifsc" class="req">IFSC Code</label>
+                <input class="input" id="ifsc" name="ifsc" type="text" placeholder="SBIN0000001"
+                    pattern="[A-Z]{4}0[A-Z0-9]{6}" title="IFSC format: 4 letters, 0, 6 alphanumerics"  required />
+            </div>
+
+            <!-- step7 -->
+
+            <h2 class="label" class="step-title" id="s7">Page 8: Document Uploads</h2>
+            <p class="label" class="step-note">Only starred documents are mandatory.</p>
+
+            <!-- 1. Personal Aadhar Front -->
+            <div class="field">
+                <label class="label">Personal Aadhar - Front</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file1" id="fileInput1" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay1">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Personal Aadhar Back -->
+            <div class="field">
+                <label class="label">Personal Aadhar - Back</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file2" id="fileInput2" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay2">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Nominee Aadhar Front -->
+            <div class="field">
+                <label class="label">Nominee Aadhar - Front</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file3" id="fileInput3" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay3">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Nominee Aadhar Back -->
+            <div class="field">
+                <label class="label">Nominee Aadhar - Back</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file4" id="fileInput4" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay4">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. PAN Card -->
+            <div class="field">
+                <label class="label">PAN Card *</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file5" id="fileInput5" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay5">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Passbook / Cancelled Cheque -->
+            <div class="field">
+                <label class="label">Passbook / Cancelled Cheque *</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file6" id="fileInput6" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay6">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Applicant Form (Scanned) -->
+            <div class="field">
+                <label class="label">Applicant Form (Scanned)</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file7" id="fileInput7" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay7">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Applicant Signature -->
+            <div class="field">
+                <label class="label">Applicant Signature (Optional)</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file8" id="fileInput8" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay8">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. Upload Image -->
+            <div class="field">
+                <label class="label">Upload Image (Optional)</label>
+                <div class="control">
+                    <div class="file has-name is-fullwidth">
+                        <label class="file-label">
+                            <input class="file-input" type="file" name="file9" id="fileInput9" accept="*/*"  required />
+                            <span class="file-cta">
+                                <span class="file-icon"><i class="fas fa-upload"></i></span>
+                                <span class="file-label">Choose a file…</span>
+                            </span>
+                            <span class="file-name" id="fileNameDisplay9">No file selected</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agree to terms -->
+            <div class="field">
+                <label class="label">Agree to Terms</label>
+                <div class="control">
+                    <label class="checkbox">
+                        <input type="checkbox" name="AgreeToTerms" value="yes"  required /> I agree to the terms
+                    </label>
+                </div>
+            </div>
+
+            <!-- Additional info -->
+            <div class="field">
+                <label class="label">Additional Information</label>
+                <div class="control">
+                    <textarea class="textarea" name="Notes" placeholder="Any additional information"  required></textarea>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="field is-grouped">
+                <div class="control">
+                    <button class="button is-primary" type="submit" id="submit-button">Submit</button>
+                </div>
+                <div class="control">
+                    <button class="button is-danger" type="button" id="cancel-button">Cancel</button>
+                </div>
+            </div>
+    </form>
+
+    <div id="message" style="display:none; margin:20px; padding:10px; border-radius:4px; font-weight:bold;"></div>
+
+
+    <div id="message" style="display:none; margin:20px; padding:10px; border-radius:4px; font-weight:bold;"></div>
+
+    <script src="script.js"> </script>
+
+</body>
+
+</html>
